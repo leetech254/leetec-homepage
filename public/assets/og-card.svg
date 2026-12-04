@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172119"/><stop offset="1" stop-color="#0c110e"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#91b85c" stop-opacity=".3"/><stop offset="1" stop-color="#91b85c" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" fill="none" stroke="#c7f36b" stroke-opacity=".08" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <ellipse cx="890" cy="320" rx="410" ry="360" fill="url(#glow)"/>
+  <rect x="74" y="72" width="60" height="60" rx="18" fill="#172119" stroke="#405441" stroke-width="2"/>
+  <path d="M94 86v34h25" fill="none" stroke="#c7f36b" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <path d="M104 96h16v10h-16" fill="none" stroke="#edf0e8" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <circle cx="119.5" cy="120" r="3.5" fill="#74dfb0"/>
+  <text x="154" y="112" fill="#edf0e8" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" letter-spacing="-2">lee<tspan fill="#c7f36b">tech</tspan></text>
+  <text x="76" y="260" fill="#c7f36b" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4">DIGITAL PRODUCTS · APIS · SERVICES</text>
+  <text x="72" y="355" fill="#edf0e8" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-4">Practical technology.</text>
+  <text x="72" y="440" fill="#c7f36b" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-4">Built for what’s next.</text>
+  <text x="78" y="512" fill="#a3aea2" font-family="Arial, Helvetica, sans-serif" font-size="24">Orbit Growth · LeeTec M-Pesa API · Bot hosting</text>
+  <g fill="none" stroke="#c7f36b" stroke-opacity=".4">
+    <ellipse cx="987" cy="337" rx="180" ry="75" transform="rotate(-32 987 337)"/>
+    <ellipse cx="987" cy="337" rx="204" ry="94" transform="rotate(35 987 337)" stroke="#74dfb0" stroke-opacity=".28"/>
+  </g>
+  <circle cx="838" cy="210" r="8" fill="#c7f36b"/><circle cx="1104" cy="415" r="8" fill="#74dfb0"/>
+  <circle cx="974" cy="337" r="74" fill="#151d17" stroke="#c7f36b" stroke-opacity=".4" stroke-width="2"/>
+  <text x="974" y="330" text-anchor="middle" fill="#c7f36b" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4">LEE TECH</text>
+  <text x="974" y="360" text-anchor="middle" fill="#a3aea2" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1">ONE STUDIO. USEFUL SYSTEMS.</text>
+  <path d="M72 560h1056" stroke="#edf0e8" stroke-opacity=".16"/>
+  <text x="78" y="594" fill="#839084" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1">LEETECH254 · LEE TECH</text>
+</svg>
