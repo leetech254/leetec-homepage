@@ -10,7 +10,9 @@ The deployed site is `public/index.html`; its stylesheet, crawler policy, route 
 
 ## Search and sharing metadata
 
-The chosen canonical origin is `https://leetec.xyz/`. The page includes matching canonical and `og:url` metadata, an Organization URL, Open Graph/Twitter metadata with a 1200 × 630 image served from the site, and `public/sitemap.xml`. `public/robots.txt` advertises the sitemap. Keep these absolute URLs aligned if the canonical domain changes.
+The chosen canonical origin is `https://leetec.xyz/`. The page includes matching canonical and `og:url` metadata, an Organization URL, Open Graph/Twitter metadata with a 1200 × 630 image served from the site, and `public/sitemap.xml`. `public/robots.txt` advertises the sitemap. Keep these absolute URLs aligned if the canonical domain changes. The homepage content is written around Lee Tech’s actual products and services, with Organization contact details and social profiles in JSON-LD.
+
+After verifying `https://leetec.xyz/` in Google Search Console, submit `https://leetec.xyz/sitemap.xml` and inspect the homepage URL. Sitemap submission helps discovery but does not guarantee indexing or ranking. Keep the sitemap limited to canonical, indexable pages.
 
 To connect the domain after importing the project, open the Vercel project’s **Settings → Domains**, add `leetec.xyz`, and follow the DNS records Vercel displays at your domain provider. Wait for Vercel to verify the domain and provision HTTPS. If you also add `www.leetec.xyz`, configure it to redirect to the canonical apex domain `leetec.xyz`.
 
