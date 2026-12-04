@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://leetec.xyz/sitemap.xml

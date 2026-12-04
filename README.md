@@ -10,7 +10,9 @@ The deployed site is `public/index.html`; its stylesheet, crawler policy, route 
 
 ## Search and sharing metadata
 
-The page contains meaningful, static HTML, a descriptive title and description, focused keywords, Organization structured data, a scalable SVG favicon, and Open Graph/Twitter metadata with a 1200 × 630 share image. Canonical and `og:url` tags are intentionally omitted until the final public hostname is confirmed. Once the domain is chosen, add that exact origin to the homepage's canonical and `og:url` metadata, then publish a matching sitemap entry if desired. The share image uses the public repository's `main` branch.
+The chosen canonical origin is `https://leetec.xyz/`. The page includes matching canonical and `og:url` metadata, an Organization URL, Open Graph/Twitter metadata with a 1200 × 630 image served from the site, and `public/sitemap.xml`. `public/robots.txt` advertises the sitemap. Keep these absolute URLs aligned if the canonical domain changes.
+
+To connect the domain after importing the project, open the Vercel project’s **Settings → Domains**, add `leetec.xyz`, and follow the DNS records Vercel displays at your domain provider. Wait for Vercel to verify the domain and provision HTTPS. If you also add `www.leetec.xyz`, configure it to redirect to the canonical apex domain `leetec.xyz`.
 
 ## Featured destinations
 
