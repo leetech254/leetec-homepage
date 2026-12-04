@@ -23,4 +23,4 @@ To connect the domain after importing the project, open the Vercel project’s *
 
 ## Contact
 
-The service enquiry links use the contact email listed on the public Lee Tech Hub: <mailto:marketpro.online.admin@gmail.com>.
+Contact Lee Tech on WhatsApp at <https://wa.me/254116553618>, Telegram at <https://t.me/lee_tech254_bot> (`@lee_tech254_bot`), or email <mailto:leetec.online@gmail.com>. Follow the <https://whatsapp.com/channel/0029Vb9GMft7YSd5GfsIyZ2H> WhatsApp channel: **💠 ❰ TECH - DIGITAL SOLUTIONS HUB ❱**.

@@ -160,6 +160,7 @@ img { max-width: 100%; }
 .contact-inner .eyebrow { margin: 0 0 6px; color: #a5b2a2; font-size: 9px; }
 .contact-inner h2 { margin: 0; font-family: var(--display); font-size: clamp(23px, 3vw, 34px); font-weight: 570; letter-spacing: -.055em; }
 .contact-inner .button { flex: 0 0 auto; }
+.contact-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 
 .site-footer { background: #0c110e; }
 .footer-main { display: grid; grid-template-columns: 1.55fr 1fr 1.2fr .8fr; gap: 40px; padding-top: 66px; padding-bottom: 58px; }
